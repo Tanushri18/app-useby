@@ -1,6 +1,137 @@
 <resources>
     <string name="app_name">UseBy</string>
+
+    <!-- Navigation -->
     <string name="pantry_title">Pantry</string>
-    <string name="pantry_empty_title">Your pantry is empty</string>
-    <string name="pantry_empty_message">Items you add will show up here, soonest to expire first.</string>
+    <string name="insights_title">Insights</string>
+    <string name="settings_title">Settings</string>
+    <string name="back">Back</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Expiry -->
+    <string name="expired">Expired</string>
+    <string name="today">Today</string>
+    <string name="tomorrow">Tomorrow</string>
+    <plurals name="days"><item quantity="one">%d day</item><item quantity="other">%d days</item></plurals>
+    <plurals name="months"><item quantity="one">%d month</item><item quantity="other">%d months</item></plurals>
+    <plurals name="years"><item quantity="one">%d year</item><item quantity="other">%d years</item></plurals>
+    <string name="use_by_today">Use by today</string>
+    <string name="use_by_tomorrow">Use by tomorrow</string>
+    <string name="use_within">Use within %s</string>
+
+    <!-- Locations -->
+    <string name="fridge">Fridge</string>
+    <string name="freezer">Freezer</string>
+    <string name="cupboard">Cupboard</string>
+
+    <!-- Pantry -->
+    <string name="pantry_empty_ticket">Empty</string>
+    <string name="pantry_empty_title">Nothing on the shelf yet</string>
+    <string name="pantry_empty_message">Scan a barcode to add your first item. It will show up here, soonest to expire first.</string>
+    <plurals name="use_this_week"><item quantity="one">%d thing to use this week</item><item quantity="other">%d things to use this week</item></plurals>
+    <string name="nothing_this_week">Nothing to use up this week</string>
+    <string name="all_clear">All clear</string>
+    <string name="later">Later</string>
+    <string name="no_matches">No items match.</string>
+    <string name="filter_all">All %d</string>
+    <string name="filter_count">%1$s %2$d</string>
+    <string name="location_and_quantity">%1$s, %2$d left</string>
+    <string name="search">Search pantry</string>
+    <string name="close_search">Close search</string>
+    <string name="scan">Scan</string>
+    <string name="marked_used">%s marked as used</string>
+    <string name="marked_wasted">%s marked as thrown away</string>
+    <string name="undo">Undo</string>
+
+    <!-- Scan -->
+    <string name="scan_title">Scan item</string>
+    <string name="scan_heading">Line up the barcode</string>
+    <string name="scan_message">It scans by itself, then shows the product details.</string>
+    <string name="torch_on">Turn on torch</string>
+    <string name="torch_off">Turn off torch</string>
+    <string name="type_barcode">Type barcode</string>
+    <string name="add_by_hand">Add by hand</string>
+    <string name="barcode">Barcode</string>
+    <string name="barcode_hint">8 to 14 digits</string>
+    <string name="look_up">Look up</string>
+    <string name="camera_needed">Allow the camera to scan</string>
+    <string name="camera_needed_message">UseBy only uses the camera to read barcodes. No pictures are saved or sent.</string>
+    <string name="allow_camera">Allow camera</string>
+    <string name="open_app_settings">Open app settings</string>
+
+    <!-- Product and item details -->
+    <string name="looking_up">Looking up the product</string>
+    <string name="not_found_title">This product isn\'t listed yet</string>
+    <string name="not_found_message">Open Food Facts has no details for barcode %s. You can still add it by hand.</string>
+    <string name="lookup_failed_title">Couldn\'t look up the product</string>
+    <string name="lookup_failed_message">Check your connection and try again, or add it by hand.</string>
+    <string name="try_again">Try again</string>
+    <string name="add_to_pantry">Add to pantry</string>
+    <string name="edit_item">Edit item</string>
+    <string name="use_by">Use by</string>
+    <string name="kept_in">Kept in</string>
+    <string name="quantity">Quantity</string>
+    <string name="threw_it_away">Threw it away</string>
+    <string name="used_it">Used it</string>
+    <string name="scores">Scores</string>
+    <string name="nutri_score">Nutri-Score</string>
+    <string name="nutri_score_meaning">Nutrition quality, from A (best) to E</string>
+    <string name="processing">Processing</string>
+    <string name="nova_1">Unprocessed or minimally processed</string>
+    <string name="nova_2">Processed cooking ingredient</string>
+    <string name="nova_3">Processed</string>
+    <string name="nova_4">Ultra-processed</string>
+    <string name="nutrition">Nutrition per 100 g or 100 ml</string>
+    <string name="energy">Energy</string>
+    <string name="fat">Fat</string>
+    <string name="saturated_fat">of which saturates</string>
+    <string name="carbohydrates">Carbohydrates</string>
+    <string name="sugars">of which sugars</string>
+    <string name="fibre">Fibre</string>
+    <string name="protein">Protein</string>
+    <string name="salt">Salt</string>
+    <string name="kcal_value">%s kcal</string>
+    <string name="grams_value">%s g</string>
+    <string name="allergens">Allergens</string>
+    <string name="traces">May contain</string>
+    <string name="ingredients">Ingredients</string>
+    <string name="about_product">About this product</string>
+    <string name="serving_size">Serving size</string>
+    <string name="labels">Labels</string>
+    <string name="categories">Categories</string>
+    <string name="data_credit">Product details come from Open Food Facts and can be incomplete. Always check the packaging for allergens and dates.</string>
+
+    <!-- Add and edit -->
+    <string name="add_item">Add item</string>
+    <string name="name">Name</string>
+    <string name="name_missing">Enter a name</string>
+    <string name="use_by_date">Use-by date</string>
+    <string name="choose_date">Choose a date</string>
+    <string name="date_missing">Choose the date printed on the pack</string>
+    <string name="plus_3_days">+3 days</string>
+    <string name="plus_1_week">+1 week</string>
+    <string name="plus_1_month">+1 month</string>
+    <string name="set_date">Set date</string>
+    <string name="one_less">One less</string>
+    <string name="one_more">One more</string>
+    <string name="save_changes">Save changes</string>
+    <string name="delete_item">Delete item</string>
+    <string name="delete_question">Delete this item?</string>
+    <string name="delete_message">Use this for items added by mistake. It won\'t count as used or thrown away.</string>
+
+    <!-- Insights -->
+    <string name="insights_empty_title">No history yet</string>
+    <string name="insights_empty_message">When you mark items as used or thrown away, you\'ll see how much food you save.</string>
+    <string name="insights_summary">%1$d of %2$d items used</string>
+    <string name="used">Used</string>
+    <string name="thrown_away">Thrown away</string>
+    <string name="history">History</string>
+
+    <!-- Settings -->
+    <string name="privacy">Privacy</string>
+    <string name="privacy_message">Your pantry stays on this device. When you scan a new product, its barcode is sent to Open Food Facts to find the details. Barcodes are read on the device with Google ML Kit, which may send Google usage and performance data.</string>
+    <string name="product_data">Product data</string>
+    <string name="product_data_message">Product details and photos come from Open Food Facts, a database made by volunteers.</string>
+    <string name="open_food_facts_link">Visit Open Food Facts</string>
+    <string name="version">Version %s</string>
 </resources>
