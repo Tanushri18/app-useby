@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Jar lid -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,32h28v7h-28z" />
+    <!-- Jar with a clock-hand cutout -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M37,43h34v33h-34z M52,50v13h11v-4h-7v-9z" />
+</vector>
