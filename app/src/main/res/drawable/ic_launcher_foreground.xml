@@ -4,13 +4,19 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- Jar lid -->
+    <!-- Lid -->
     <path
         android:fillColor="#FFFFFF"
-        android:pathData="M40,32h28v7h-28z" />
-    <!-- Jar with a clock-hand cutout -->
+        android:pathData="M40,29h28v7h-28z" />
+    <!-- Jar -->
     <path
         android:fillColor="#FFFFFF"
-        android:fillType="evenOdd"
-        android:pathData="M37,43h34v33h-34z M52,50v13h11v-4h-7v-9z" />
+        android:pathData="M39,40h30a5,5 0,0 1,5 5v28a5,5 0,0 1,-5 5h-30a5,5 0,0 1,-5 -5v-28a5,5 0,0 1,5 -5z" />
+    <!-- Use-by ticket -->
+    <path
+        android:fillColor="#FFD34D"
+        android:pathData="M34,52h40v15h-40z" />
+    <path
+        android:fillColor="#2B2100"
+        android:pathData="M42,58h24v3h-24z" />
 </vector>
